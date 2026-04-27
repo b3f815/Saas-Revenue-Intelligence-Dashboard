@@ -1,6 +1,6 @@
 # SaaS Revenue Intelligence Dashboard
 
-🚀 End-to-End SaaS Financial Analytics Case Study (Python)
+🚀 [End-to-End SaaS Financial Analytics Case Study (Python)](https://saas-revenue-intelligence-dashboard-5xr4e4axbuy2d63vfki3id.streamlit.app/)
 
 NimbusHR is a subscription-based SaaS platform providing HR management solutions for small and medium-sized businesses.
 This project simulates a real-world Revenue Intelligence System used by SaaS companies to monitor growth, retention, and profitability.
